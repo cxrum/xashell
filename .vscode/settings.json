@@ -1,0 +1,4 @@
+{
+  "qt-qml.qmlls.useQmlImportPathEnvVar": true,
+  "qt-qml.qmlls.customExePath": "/usr/bin/qmlls6"
+}
